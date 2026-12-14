@@ -39,3 +39,23 @@ EONA is Not
 	•	Not a social network
 
 EONA is an identity layer for people who live outside national identity systems.
+
+A Note to the OpenAI Team
+
+Dear OpenAI Team,
+
+I founded EONA in December 2025 with the vision of building an independent, decentralized identity infrastructure that transcends national borders.
+
+Unfortunately, as an independent developer with limited financial resources and AI coding quotas, I have been unable to continue development at the pace I originally envisioned.
+
+EONA is still at an early stage, but its mission has not been abandoned.
+
+I sincerely hope that the Codex for Open Source program will give this project an opportunity to resume development and turn its original vision into reality.
+
+Thank you for supporting independent developers and the open-source community, including those who are still at the beginning of their journey.
+
+Sincerely,
+
+Sam Xia
+Founder & Maintainer of EONA
+December 14, 2026
